@@ -21,7 +21,7 @@ BaselineOfPharoGemStoneFFI >> baseline: spec [
 { #category : 'private' }
 BaselineOfPharoGemStoneFFI >> githubUrlForGemTalkProject: projectName [
 
-	^ 'github://GemTalk/' , projectName , ':main'
+	^ 'github://GemTalk/' , projectName , ':main/src'
 ]
 
 { #category : 'private' }
